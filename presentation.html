@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Meeting-to-Task Bot — Presentation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="particles" id="particles"></div>
+<div class="kbd-hint"><kbd>←</kbd> <kbd>→</kbd> or click to navigate</div>
+
+<div class="deck" id="deck">
+
+    <!-- SLIDE 1: Title -->
+    <div class="slide active" id="slide-0">
+        <div class="hero-icon" style="position:relative;">🤖</div>
+        <div class="big-title">AI Meeting-to-Task<br><span class="gradient">Bot</span></div>
+        <p class="slide-subtitle" style="margin-top:24px;">Transform unstructured meetings into structured, trackable tasks — automatically.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;">
+            <span class="tag">🎯 Task Extraction</span>
+            <span class="tag">👤 Owner Assignment</span>
+            <span class="tag">📅 Deadline Detection</span>
+            <span class="tag">🔗 Tool Integration</span>
+        </div>
+    </div>
+
+    <!-- SLIDE 2: Problem -->
+    <div class="slide" id="slide-1">
+        <span class="section-label" style="color:var(--red);"><span style="display:inline-block;width:24px;height:2px;background:var(--red);"></span>The Problem</span>
+        <h1 class="slide-title">Meetings <span class="gradient" style="background:var(--g4);-webkit-background-clip:text;background-clip:text;">Generate Chaos</span></h1>
+        <p class="slide-subtitle">Decisions are made, but rarely translated into clear, trackable actions.</p>
+        <div class="card-grid cols-3">
+            <div class="card">
+                <div class="card-icon" style="background:rgba(244,63,94,.12);color:var(--red);">📝</div>
+                <h3>Manual Note-Taking</h3>
+                <p>Action items are written manually, often missed, or remembered differently by different participants.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon" style="background:rgba(251,146,60,.12);color:var(--orange);">❓</div>
+                <h3>Unclear Ownership</h3>
+                <p>Confusion about who is responsible for what. No single source of truth for task assignments.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon" style="background:rgba(168,85,247,.12);color:var(--purple);">🔄</div>
+                <h3>Repeated Follow-ups</h3>
+                <p>Teams schedule extra meetings just to clarify what was already discussed, wasting everyone's time.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SLIDE 3: Cost -->
+    <div class="slide" id="slide-2">
+        <span class="section-label" style="color:var(--orange);"><span style="display:inline-block;width:24px;height:2px;background:var(--orange);"></span>Why This Matters</span>
+        <h1 class="slide-title">The Real <span class="gradient" style="background:var(--g4);-webkit-background-clip:text;background-clip:text;">Cost</span></h1>
+        <p class="slide-subtitle">Teams lose significant time and productivity to poor meeting follow-through.</p>
+        <div class="stat-row">
+            <div class="stat"><div class="stat-value" data-count="73" data-suffix="%">0%</div><div class="stat-label">of professionals do other<br>work during meetings</div></div>
+            <div class="stat"><div class="stat-value" data-count="37" data-prefix="$" data-suffix="B">$0B</div><div class="stat-label">lost annually to<br>unproductive meetings</div></div>
+            <div class="stat"><div class="stat-value" data-count="47" data-suffix="%">0%</div><div class="stat-label">of action items are<br>never followed up on</div></div>
+            <div class="stat"><div class="stat-value" data-count="3.2" data-suffix="h">0h</div><div class="stat-label">per week spent on<br>follow-up meetings</div></div>
+        </div>
+    </div>
+
+    <!-- SLIDE 4: Solution -->
+    <div class="slide" id="slide-3">
+        <span class="section-label" style="color:var(--cyan);"><span style="display:inline-block;width:24px;height:2px;background:var(--cyan);"></span>Our Solution</span>
+        <h1 class="slide-title"><span class="gradient">AI Meeting-to-Task Bot</span></h1>
+        <p class="slide-subtitle">Listens to meeting audio or reads text. Automatically extracts tasks, owners, and deadlines into structured task lists.</p>
+        <div class="card-grid cols-2" style="max-width:800px;">
+            <div class="card"><div class="card-icon" style="background:rgba(79,140,255,.12);color:var(--blue);">🎙️</div><h3>Audio & Text Input</h3><p>Accepts meeting recordings, live audio streams, or pasted meeting transcripts.</p></div>
+            <div class="card"><div class="card-icon" style="background:rgba(168,85,247,.12);color:var(--purple);">🧠</div><h3>AI-Powered Extraction</h3><p>Uses NLP to identify action items, responsible owners, and deadlines.</p></div>
+            <div class="card"><div class="card-icon" style="background:rgba(34,211,238,.12);color:var(--cyan);">📋</div><h3>Structured Output</h3><p>Generates task lists with assignees, due dates, priority levels, and context.</p></div>
+            <div class="card"><div class="card-icon" style="background:rgba(236,72,153,.12);color:var(--pink);">🔗</div><h3>Direct Integrations</h3><p>Push tasks directly into Jira, Trello, Notion, Asana, or any PM tool.</p></div>
+        </div>
+    </div>
+
+    <!-- SLIDE 5: How It Works -->
+    <div class="slide" id="slide-4">
+        <span class="section-label" style="color:var(--blue);"><span style="display:inline-block;width:24px;height:2px;background:var(--blue);"></span>How It Works</span>
+        <h1 class="slide-title">End-to-End <span class="gradient">Workflow</span></h1>
+        <p class="slide-subtitle">From meeting audio to actionable tasks in seconds.</p>
+        <div class="flow">
+            <div class="flow-step"><div class="icon">🎙️</div><h4>Audio / Text</h4><p>Meeting input captured</p></div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><div class="icon">📝</div><h4>Transcription</h4><p>Speech-to-text via AI</p></div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><div class="icon">🧠</div><h4>NLP Analysis</h4><p>Extract tasks & owners</p></div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><div class="icon">📋</div><h4>Task List</h4><p>Structured output</p></div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><div class="icon">🚀</div><h4>Push to Tools</h4><p>Jira, Trello, Notion</p></div>
+        </div>
+    </div>
+
+    <!-- SLIDE 6: Key Features -->
+    <div class="slide" id="slide-5">
+        <span class="section-label" style="color:var(--purple);"><span style="display:inline-block;width:24px;height:2px;background:var(--purple);"></span>Key Features</span>
+        <h1 class="slide-title">What Makes It <span class="gradient">Powerful</span></h1>
+        <div class="feature-list" style="margin-top:32px;">
+            <div class="feature-row"><div class="feature-num" style="color:var(--blue);">01</div><div class="feature-text"><h4>Smart Task Detection</h4><p>Understands implicit and explicit task language — "let's do this", "can you handle", "by Friday".</p></div></div>
+            <div class="feature-row"><div class="feature-num" style="color:var(--purple);">02</div><div class="feature-text"><h4>Owner Identification</h4><p>Maps tasks to team members using speaker recognition and context analysis.</p></div></div>
+            <div class="feature-row"><div class="feature-num" style="color:var(--pink);">03</div><div class="feature-text"><h4>Deadline Extraction</h4><p>Detects temporal references like "next Monday", "end of sprint" and converts to real dates.</p></div></div>
+            <div class="feature-row"><div class="feature-num" style="color:var(--cyan);">04</div><div class="feature-text"><h4>Priority Classification</h4><p>Automatically assigns priority levels based on tone, urgency language, and context.</p></div></div>
+            <div class="feature-row"><div class="feature-num" style="color:var(--orange);">05</div><div class="feature-text"><h4>Meeting Summary</h4><p>Generates a concise summary alongside tasks for complete meeting documentation.</p></div></div>
+        </div>
+    </div>
+
+    <!-- SLIDE 7: Tech Stack -->
+    <div class="slide" id="slide-6">
+        <span class="section-label" style="color:var(--cyan);"><span style="display:inline-block;width:24px;height:2px;background:var(--cyan);"></span>Technology</span>
+        <h1 class="slide-title">Tech <span class="gradient">Stack</span></h1>
+        <p class="slide-subtitle">Built on cutting-edge AI & cloud technologies.</p>
+        <div class="tech-grid">
+            <div class="tech-card"><div class="tech-icon" style="background:rgba(79,140,255,.12);color:var(--blue);">🗣️</div><div><h4>Whisper / Deepgram</h4><p>Speech Recognition</p></div></div>
+            <div class="tech-card"><div class="tech-icon" style="background:rgba(168,85,247,.12);color:var(--purple);">🧠</div><div><h4>GPT-4 / LLaMA</h4><p>NLP & Task Extraction</p></div></div>
+            <div class="tech-card"><div class="tech-icon" style="background:rgba(34,211,238,.12);color:var(--cyan);">⚡</div><div><h4>FastAPI / Node.js</h4><p>Backend Services</p></div></div>
+            <div class="tech-card"><div class="tech-icon" style="background:rgba(236,72,153,.12);color:var(--pink);">⚛️</div><div><h4>React / Next.js</h4><p>Frontend Dashboard</p></div></div>
+            <div class="tech-card"><div class="tech-icon" style="background:rgba(251,146,60,.12);color:var(--orange);">🗄️</div><div><h4>PostgreSQL / Redis</h4><p>Data & Caching</p></div></div>
+            <div class="tech-card"><div class="tech-icon" style="background:rgba(244,63,94,.12);color:var(--red);">☁️</div><div><h4>AWS / GCP</h4><p>Cloud Infrastructure</p></div></div>
+        </div>
+    </div>
+
+    <!-- SLIDE 8: Integrations -->
+    <div class="slide" id="slide-7">
+        <span class="section-label" style="color:var(--blue);"><span style="display:inline-block;width:24px;height:2px;background:var(--blue);"></span>Integrations</span>
+        <h1 class="slide-title">Works With Your <span class="gradient">Tools</span></h1>
+        <p class="slide-subtitle">Seamlessly integrates with the project management tools your team already uses.</p>
+        <div class="integration-grid">
+            <div class="integration-item"><div class="logo">📊</div><span>Jira</span></div>
+            <div class="integration-item"><div class="logo">📋</div><span>Trello</span></div>
+            <div class="integration-item"><div class="logo">📓</div><span>Notion</span></div>
+            <div class="integration-item"><div class="logo">✅</div><span>Asana</span></div>
+            <div class="integration-item"><div class="logo">💬</div><span>Slack</span></div>
+            <div class="integration-item"><div class="logo">📧</div><span>MS Teams</span></div>
+            <div class="integration-item"><div class="logo">📅</div><span>Google Cal</span></div>
+            <div class="integration-item"><div class="logo">📎</div><span>Monday.com</span></div>
+        </div>
+    </div>
+
+    <!-- SLIDE 9: Before vs After -->
+    <div class="slide" id="slide-8">
+        <span class="section-label" style="color:var(--pink);"><span style="display:inline-block;width:24px;height:2px;background:var(--pink);"></span>Comparison</span>
+        <h1 class="slide-title">Before vs <span class="gradient">After</span></h1>
+        <p class="slide-subtitle">See the dramatic improvement in meeting follow-through.</p>
+        <table class="comparison-table">
+            <thead><tr><th>Aspect</th><th>Before</th><th>After</th></tr></thead>
+            <tbody>
+                <tr><td>Task Capture</td><td><span class="badge-before">Manual & Incomplete</span></td><td><span class="badge-after">Automated & Complete</span></td></tr>
+                <tr><td>Ownership</td><td><span class="badge-before">Unclear / Assumed</span></td><td><span class="badge-after">Explicitly Assigned</span></td></tr>
+                <tr><td>Deadlines</td><td><span class="badge-before">Often Forgotten</span></td><td><span class="badge-after">Auto-Detected</span></td></tr>
+                <tr><td>Follow-ups</td><td><span class="badge-before">Repeated Meetings</span></td><td><span class="badge-after">Dashboard Tracking</span></td></tr>
+                <tr><td>Accountability</td><td><span class="badge-before">Low / No Tracking</span></td><td><span class="badge-after">Full Visibility</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- SLIDE 10: Impact -->
+    <div class="slide" id="slide-9">
+        <span class="section-label" style="color:var(--cyan);"><span style="display:inline-block;width:24px;height:2px;background:var(--cyan);"></span>Projected Impact</span>
+        <h1 class="slide-title">Measurable <span class="gradient">Results</span></h1>
+        <p class="slide-subtitle">Expected improvements when teams adopt the AI Meeting-to-Task Bot.</p>
+        <div class="impact-list">
+            <div class="impact-item"><div class="impact-header"><span>⏱️ Post-Meeting Effort Reduction</span><span class="pct" style="color:var(--blue);">85%</span></div><div class="impact-bar"><div class="impact-bar-fill" style="background:var(--g3);--bar-width:85%;"></div></div></div>
+            <div class="impact-item"><div class="impact-header"><span>📋 Task Capture Accuracy</span><span class="pct" style="color:var(--purple);">95%</span></div><div class="impact-bar"><div class="impact-bar-fill" style="background:var(--g1);--bar-width:95%;"></div></div></div>
+            <div class="impact-item"><div class="impact-header"><span>🔄 Follow-Up Meetings Eliminated</span><span class="pct" style="color:var(--pink);">60%</span></div><div class="impact-bar"><div class="impact-bar-fill" style="background:var(--g2);--bar-width:60%;"></div></div></div>
+            <div class="impact-item"><div class="impact-header"><span>👥 Team Accountability Score</span><span class="pct" style="color:var(--cyan);">90%</span></div><div class="impact-bar"><div class="impact-bar-fill" style="background:linear-gradient(135deg,#22d3ee,#22d3a0);--bar-width:90%;"></div></div></div>
+        </div>
+    </div>
+
+    <!-- SLIDE 11: Roadmap -->
+    <div class="slide" id="slide-10">
+        <span class="section-label" style="color:var(--purple);"><span style="display:inline-block;width:24px;height:2px;background:var(--purple);"></span>Roadmap</span>
+        <h1 class="slide-title">Development <span class="gradient">Timeline</span></h1>
+        <div class="timeline" style="margin-top:32px;">
+            <div class="timeline-item"><div class="timeline-dot" style="background:var(--g3);color:#000;">P1</div><div class="timeline-content"><h4>Phase 1 — Core Engine (Weeks 1–4)</h4><p>Speech-to-text pipeline, NLP task extraction, basic UI dashboard.</p></div></div>
+            <div class="timeline-item"><div class="timeline-dot" style="background:var(--g1);color:#000;">P2</div><div class="timeline-content"><h4>Phase 2 — Smart Features (Weeks 5–8)</h4><p>Owner detection, deadline parsing, priority classification, meeting summaries.</p></div></div>
+            <div class="timeline-item"><div class="timeline-dot" style="background:var(--g2);color:#000;">P3</div><div class="timeline-content"><h4>Phase 3 — Integrations (Weeks 9–12)</h4><p>Jira, Trello, Notion, Slack connectors. API for custom integrations.</p></div></div>
+            <div class="timeline-item"><div class="timeline-dot" style="background:var(--g4);color:#000;">P4</div><div class="timeline-content"><h4>Phase 4 — Scale & Launch (Weeks 13–16)</h4><p>Beta testing, performance optimization, enterprise features, public launch.</p></div></div>
+        </div>
+    </div>
+
+    <!-- SLIDE 12: Thank You -->
+    <div class="slide" id="slide-11">
+        <div class="cta-box">
+            <h2>Ready to Transform<br>Your Meetings?</h2>
+            <p>Stop losing action items. Start executing faster.<br>The AI Meeting-to-Task Bot is your team's new superpower.</p>
+            <button class="cta-btn">🚀 Get Started</button>
+        </div>
+        <div style="margin-top:40px;text-align:center;">
+            <p style="color:var(--t3);font-size:.9rem;">Thank you for your time!</p>
+            <p style="color:var(--t2);font-size:.85rem;margin-top:8px;">Questions? Let's discuss.</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- Navigation -->
+<div class="nav-bar">
+    <button class="nav-btn" id="prevBtn" onclick="changeSlide(-1)" disabled>← Prev</button>
+    <div class="progress-dots" id="progressDots"></div>
+    <span class="slide-counter" id="slideCounter">01 / 12</span>
+    <button class="nav-btn" id="nextBtn" onclick="changeSlide(1)">Next →</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
